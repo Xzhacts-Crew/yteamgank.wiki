@@ -14,21 +14,32 @@
 * Monitoring Web Traffic menggunakan Cloudflare .
 * Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
 * Penggunaan Domain pada layanan web untuk memastikan bahwa tidak ada dua situs web yang memiliki alamat domain yang sama.
-* Melakukukan pengecekan saat mengakses web
+* Melakukan pengecekan saat mengakses web
 ## Secure Apache dengan Let's Encrypt
 Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
-* > Installing Certbot
-* > sudo apt install certbot python3-certbot-apache
-* > Check Konfigurasi Apache Virtual Host
-* > sudo nano /etc/apache2/sites-available/your_domain.conf
-* > sudo apache2ctl configtest
-* > sudo systemctl reload apache2
-* > sudo ufw status
-* > sudo ufw allow 'Apache Full'
-* > sudo ufw delete allow 'Apache'
-* > sudo ufw status
-* > sudo certbot --apache
-* > sudo systemctl status certbot.timer
+> Installing Certbot
+
+> sudo apt install certbot python3-certbot-apache
+
+> Check Konfigurasi Apache Virtual Host
+
+> sudo nano /etc/apache2/sites-available/your_domain.conf
+
+> sudo apache2ctl configtest
+
+> sudo systemctl reload apache2
+
+> sudo ufw status
+
+> sudo ufw allow 'Apache Full'
+
+> sudo ufw delete allow 'Apache'
+
+> sudo ufw status
+
+> sudo certbot --apache
+
+> sudo systemctl status certbot.timer
 ## Installation Ubuntu Server
 Pengertian install web server dengan Ubuntu" secara umum merujuk pada proses menginstal perangkat lunak server web di sistem operasi Ubuntu. Web server adalah perangkat lunak yang bertanggung jawab untuk menangani permintaan HTTP dari klien (seperti browser web) dan mengirimkan halaman web yang diminta ke klien tersebut. Ubuntu adalah sistem operasi berbasis Linux yang sering digunakan sebagai platform server.
 ## Create Web Server
@@ -63,9 +74,10 @@ link : https://somnathr.com/blog/install_cloudflared/
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/125c9627-36b4-4fc1-9efd-6f66b1db8715)
 
 ## Menambah di config.php file jika asset tidak terupload secara sempurna
-define ('WP_HOME','domainmu.com');
-define ('WP_SITEURL','domainmu.com');
-
+''''
+define ('WP_HOME','domainmu.com')
+define ('WP_SITEURL','domainmu.com')
+''''
 ### Tampilan Web 
 Untuk tampilan home berisi berita - berita ter update
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/75fa1219-2fb2-49ce-bcda-6309a5c29d25)
