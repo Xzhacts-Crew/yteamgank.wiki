@@ -6,15 +6,14 @@
 * Munif Aryaputra - 22.83.0787
 * Krisna Yogi Saputra - 22.83.0795
 * Arizka Wahyu Satria Anggara - 22.83.0802
-## 
-> > IP: 192.168.20.2
-> > Terinstal Web Server (CMS WordPress).
-> > Layanan dilindungi oleh UFW dan WAF untuk meningkatkan keamanan.
-> > Akan ditambahkan Monitoring Log Server dengan Promtail & LOKI dan Rsyslog yang akan divisualisasikan dengan Grafana.
-> > Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
-***
+## Layanan yang disediakan
+* IP: 192.168.56.112
+* URL : web.bayernmunichfanclub.site
+* Terinstal Web Server (CMS WordPress).
+* Layanan dilindungi oleh UFW dan WAF untuk meningkatkan keamanan.
+* Monitoring Web Traffic menggunakan Cloudflare .
+* Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
+* Penggunaan Domain pada layanan web untuk memastikan bahwa tidak ada dua situs web yang memiliki alamat domain yang sama.
+* Melakukukan pengecekan saat mengakses web
+##
 
-***
-
-***
-> 
