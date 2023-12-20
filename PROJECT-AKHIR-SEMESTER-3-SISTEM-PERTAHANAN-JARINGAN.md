@@ -274,10 +274,17 @@ https://www.ssllabs.com/ssltest/
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/330b5742-0db2-4372-adb0-c9baf9dc2e35)
 
 ## Menambah antisipasi serangan DDoS 
+
+Fitur "Under Attack Mode" bekerja dengan cara memeriksa setiap permintaan yang datang ke situs web dan menyaringnya untuk memastikan bahwa itu bukan bagian dari serangan. Jika ada indikasi serangan, misalnya, jika terjadi lonjakan lalu lintas yang tidak wajar, Cloudflare akan menempatkan situs web dalam mode pertahanan dan memicu mekanisme keamanan tambahan.
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/125c9627-36b4-4fc1-9efd-6f66b1db8715)
 
-### Memberikan WAF Rule di Cloudflare untuk mencegah terkena hack
+## Memberikan WAF Rule di Cloudflare
+
+Untuk meningkatkan keamanan aplikasi web mereka dan melindungi dari berbagai jenis serangan, termasuk serangan SQL injection, cross-site scripting (XSS), akses ke halam WP-login.php atau WP-admin dan sebagainya.
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
+
 Web akan ter blocking jika di akses
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
 
