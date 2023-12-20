@@ -29,3 +29,4 @@ Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajem
 * > sudo ufw status
 * > sudo certbot --apache
 * > sudo systemctl status certbot.timer
+https://github.com/Xzhacts-Crew/yteamgank/blame/9e4037e34b51340d13fa962b2ec0abfa17fb0ac1/PROJECT%20AKHIR%20SEMESTER%203%20SISTEM%20PERTAHANAN%20JARINGAN
