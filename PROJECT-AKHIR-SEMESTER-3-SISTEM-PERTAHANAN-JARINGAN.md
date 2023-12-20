@@ -89,7 +89,7 @@ Terakhir, muat ulang Apache2 untuk menerapkan semua perubahan ini:
 sudo service apache2 reload
 ````
 
-Konfigurasi basis data
+## Konfigurasi basis data
 
 Untuk mengkonfigurasi WordPress, kita perlu membuat database MySQL.
 
@@ -131,7 +131,7 @@ Aktifkan MySQL dengan:
 sudo service mysql start
 ````
 
-Konfigurasikan Wordpress untuk terhubung ke Database
+## Konfigurasikan Wordpress untuk terhubung ke Database
 
 Konfigurasi database salin contoh file konfigurasi ke wp-config.php:
 
@@ -169,7 +169,7 @@ Hapus baris tersebut (ctrl+k akan menghapus satu baris setiap kali anda menekan 
 
 Kemudian simpan 
 
-Konfigurasi Wordpress
+## Konfigurasi Wordpress
 
 Buka http://localhost/ di browser anda. Anda akan dimintai judul situs baru Anda, nama pengguna, kata sandi, dan alamat email. Perhatikan bahwa nama pengguna dan kata sandi yang Anda pilih di sini adalah untuk WordPress, dan tidak memberikan akses ke bagian lain mana pun dari server Anda - pilih nama pengguna dan kata sandi yang berbeda dengan kredensial MySQL (database) Anda, yang kami konfigurasikan untuk penggunaan WordPress, dan berbeda dengan kredensial Anda untuk masuk ke desktop atau shell komputer atau server Anda. Anda dapat memilih apakah Anda ingin situs Anda terindeks oleh mesin pencari.
 
