@@ -17,29 +17,48 @@
 * Melakukan pengecekan saat mengakses web
 ## Secure Apache dengan Let's Encrypt
 Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
-> Installing Certbot
 
-> sudo apt install certbot python3-certbot-apache
 
-> Check Konfigurasi Apache Virtual Host
+Step 1 Install Cerbot
 
-> sudo nano /etc/apache2/sites-available/your_domain.conf
+````
 
-> sudo apache2ctl configtest
+sudo apt install certbot python3-certbot-apache
 
-> sudo systemctl reload apache2
+````
 
-> sudo ufw status
+Step 2 Check Konfigurasi Apache Virtual Host
 
-> sudo ufw allow 'Apache Full'
+````
 
-> sudo ufw delete allow 'Apache'
+sudo nano /etc/apache2/sites-available/your_domain.conf
 
-> sudo ufw status
+sudo apache2ctl configtest
 
-> sudo certbot --apache
+sudo systemctl reload apache2
 
-> sudo systemctl status certbot.timer
+
+````
+
+Step 3 Memperbolehkan HTTPS melalui Firewall
+
+sudo ufw status
+
+sudo ufw allow 'Apache Full'
+
+sudo ufw delete allow 'Apache'
+
+sudo ufw status
+
+#Step 4 Mendapatkan SSL Sertifikat
+
+sudo certbot --apache
+
+#Step 5 Verifikasi Certbot untuk perpanjangan otomatis
+
+sudo systemctl status certbot.timer
+
+````
 ## Installation Ubuntu Server
 Pengertian install web server dengan Ubuntu" secara umum merujuk pada proses menginstal perangkat lunak server web di sistem operasi Ubuntu. Web server adalah perangkat lunak yang bertanggung jawab untuk menangani permintaan HTTP dari klien (seperti browser web) dan mengirimkan halaman web yang diminta ke klien tersebut. Ubuntu adalah sistem operasi berbasis Linux yang sering digunakan sebagai platform server.
 ## Create Web Server
@@ -74,10 +93,12 @@ link : https://somnathr.com/blog/install_cloudflared/
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/125c9627-36b4-4fc1-9efd-6f66b1db8715)
 
 ## Menambah di config.php file jika asset tidak terupload secara sempurna
-''''
+````
+
 define ('WP_HOME','domainmu.com')
 define ('WP_SITEURL','domainmu.com')
-''''
+
+````
 ### Tampilan Web 
 Untuk tampilan home berisi berita - berita ter update
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/75fa1219-2fb2-49ce-bcda-6309a5c29d25)
