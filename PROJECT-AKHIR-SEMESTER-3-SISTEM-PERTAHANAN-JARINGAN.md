@@ -15,33 +15,145 @@
 * Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
 * Penggunaan Domain pada layanan web untuk memastikan bahwa tidak ada dua situs web yang memiliki alamat domain yang sama.
 * Melakukan pengecekan saat mengakses web
+
+## Install PHP dan Apache
+
+````
+sudo apt update
+sudo apt install apache2 \
+                 ghostscript \
+                 libapache2-mod-php \
+                 mysql-server \
+                 php \
+                 php-bcmath \
+                 php-curl \
+                 php-imagick \
+                 php-intl \
+                 php-json \
+                 php-mbstring \
+                 php-mysql \
+                 php-xml \
+                 php-zip
+````
+
+## Install Wordpress
+
+````
+sudo mkdir -p /srv/www
+sudo chown www-data: /srv/www
+curl https://wordpress.org/latest.tar.gz | sudo -u www-data tar zx -C /srv/www
+````
+##Konfigurasi Apache untuk Wordpress
+
+Untuk membuat situs Apache untuk WordPress. 
+
+Buat /etc/apache2/sites-available/wordpress.confdengan baris berikut:
+
+````
+<VirtualHost *:80>
+    DocumentRoot /srv/www/wordpress
+    <Directory /srv/www/wordpress>
+        Options FollowSymLinks
+        AllowOverride Limit Options FileInfo
+        DirectoryIndex index.php
+        Require all granted
+    </Directory>
+    <Directory /srv/www/wordpress/wp-content>
+        Options FollowSymLinks
+        Require all granted
+    </Directory>
+</VirtualHost>
+````
+
+Aktifkan situs dengan
+
+````
+sudo a2ensite wordpress
+````
+
+Aktifkan penulisan ulang URL dengan:
+
+````
+sudo a2enmod rewrite
+````
+
+Nonaktifkan situs default “Berhasil” dengan:
+
+````
+sudo a2dissite 000-default
+````
+
+Terakhir, muat ulang Apache2 untuk menerapkan semua perubahan ini:
+
+````
+sudo service apache2 reload
+````
+
+Konfigurasi basis data
+
+Untuk mengkonfigurasi WordPress, kita perlu membuat database MySQL.
+
+````
+$ sudo mysql -u root
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 7
+Server version: 5.7.20-0ubuntu0.16.04.1 (Ubuntu)
+
+Copyright (c) 2000, 2017, Oracle and/or its affiliates. All rights reserved.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> CREATE DATABASE wordpress;
+Query OK, 1 row affected (0,00 sec)
+
+mysql> CREATE USER wordpress@localhost IDENTIFIED BY '<your-password>';
+Query OK, 1 row affected (0,00 sec)
+
+mysql> GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER
+    -> ON wordpress.*
+    -> TO wordpress@localhost;
+Query OK, 1 row affected (0,00 sec)
+
+mysql> FLUSH PRIVILEGES;
+Query OK, 1 row affected (0,00 sec)
+
+mysql> quit
+Bye
+````
+
+Aktifkan MySQL dengan:
+
+````
+sudo service mysql start
+````
+
 ## Secure Apache dengan Let's Encrypt
 Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
-
 
 Step 1 Install Cerbot
 
 ````
-
 sudo apt install certbot python3-certbot-apache
-
 ````
 
 Step 2 Check Konfigurasi Apache Virtual Host
 
 ````
-
 sudo nano /etc/apache2/sites-available/your_domain.conf
 
 sudo apache2ctl configtest
 
 sudo systemctl reload apache2
 
-
 ````
 
 Step 3 Memperbolehkan HTTPS melalui Firewall
 
+````
 sudo ufw status
 
 sudo ufw allow 'Apache Full'
@@ -49,22 +161,28 @@ sudo ufw allow 'Apache Full'
 sudo ufw delete allow 'Apache'
 
 sudo ufw status
+````
 
-#Step 4 Mendapatkan SSL Sertifikat
+Step 4 Mendapatkan SSL Sertifikat
 
+````
 sudo certbot --apache
+````
 
-#Step 5 Verifikasi Certbot untuk perpanjangan otomatis
+Step 5 Verifikasi Certbot untuk perpanjangan otomatis
 
+````
 sudo systemctl status certbot.timer
 
 ````
+
+
+
 ## Installation Ubuntu Server
 Pengertian install web server dengan Ubuntu" secara umum merujuk pada proses menginstal perangkat lunak server web di sistem operasi Ubuntu. Web server adalah perangkat lunak yang bertanggung jawab untuk menangani permintaan HTTP dari klien (seperti browser web) dan mengirimkan halaman web yang diminta ke klien tersebut. Ubuntu adalah sistem operasi berbasis Linux yang sering digunakan sebagai platform server.
 ## Create Web Server
 Web server adalah perangkat keras atau perangkat lunak yang menyediakan layanan hosting untuk situs web atau aplikasi web. Perangkat keras web server dapat berupa komputer fisik atau server yang diakses melalui internet, sementara perangkat lunak web server adalah aplikasi yang berjalan di server untuk menangani permintaan HTTP (Hypertext Transfer Protocol) dari klien, seperti browser web, dan memberikan respons dengan mengirimkan halaman web yang diminta.
-## Installation Apache2
-Instalasi Apache2 pada Ubuntu adalah langkah-langkah untuk menginstal server web Apache versi 2, yang merupakan salah satu server web open source yang paling populer dan banyak digunakan di dunia. Apache2 umumnya digunakan untuk menjalankan situs web statis dan dinamis.
+
 ## Installation SSH Server
 SSH (Secure Shell) adalah protokol jaringan yang memungkinkan pertukaran data yang aman melalui saluran terenkripsi antara dua perangkat. Selain itu, "SSH Server" merujuk pada perangkat lunak server yang mendukung protokol SSH dan memungkinkan akses aman dari jarak jauh ke sistem atau mesin tersebut.
 ## Installation PHP
