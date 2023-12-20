@@ -224,7 +224,7 @@ sudo cloudflared service install eyJhIjoiZmU5YmZhODZhMGU0NjBlY2FmMmE2NmRkZTdkMzM
 ## Secure Apache dengan Let's Encrypt
 Kita menggunakan Certbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
 
-Step 1 Install Cerbot
+Step 1 Install Certbot
 
 ````
 sudo apt install certbot python3-certbot-apache
@@ -306,6 +306,28 @@ Step 2 Verifikasi Nmap yang ter install
 
 ````
 nmap --version
+````
+
+## Install Htop dengan APT
+
+Htop dapat membantu dalam memantau penggunaan CPU, memori, dan sumber daya lainnya oleh proses pada sistem. Dengan memahami penggunaan sumber daya, administrator dapat mendeteksi perilaku yang tidak biasa atau aktivitas yang mencurigakan.
+
+Step 1 tambahkan Htop PPA ke system:
+
+````
+sudo add-apt-repository ppa:gaod/htop -y
+````
+
+Step 2 update system package list:
+
+````
+sudo apt update
+````
+
+Step 3 Install Htop 
+
+````
+sudo apt install htop
 ````
 
 ## Tampilan Web 
