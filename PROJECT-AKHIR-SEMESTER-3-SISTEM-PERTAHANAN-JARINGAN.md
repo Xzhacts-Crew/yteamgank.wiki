@@ -292,8 +292,23 @@ Web akan ter blocking jika di akses
 
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
 
+## Install Nmap
 
-### Tampilan Web 
+Nmap merupakan kependekan dari "Network Mapper" yang berbasis open souce yang digunakan untuk melakukan pemindaian mencakup identifikasi perangkat, alamat IP, dan port yang terbuka.
+
+Step 1 Install Nmap
+
+````
+sudo apt-get install nmap
+````
+
+Step 2 Verifikasi Nmap yang ter install
+
+````
+nmap --version
+````
+
+## Tampilan Web 
 
 Untuk tampilan home berisi berita - berita ter update
 
