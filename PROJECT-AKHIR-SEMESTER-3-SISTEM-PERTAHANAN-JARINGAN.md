@@ -173,7 +173,9 @@ Konfigurasi Wordpress
 
 Buka http://localhost/ di browser anda. Anda akan dimintai judul situs baru Anda, nama pengguna, kata sandi, dan alamat email. Perhatikan bahwa nama pengguna dan kata sandi yang Anda pilih di sini adalah untuk WordPress, dan tidak memberikan akses ke bagian lain mana pun dari server Anda - pilih nama pengguna dan kata sandi yang berbeda dengan kredensial MySQL (database) Anda, yang kami konfigurasikan untuk penggunaan WordPress, dan berbeda dengan kredensial Anda untuk masuk ke desktop atau shell komputer atau server Anda. Anda dapat memilih apakah Anda ingin situs Anda terindeks oleh mesin pencari.
 
+
 ![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/745523a5-55ce-4606-a711-7851bc9feb78)
+
 
 Anda sekarang dapat masuk di bawah http://localhost/wp-login.php. Di Dashboard WordPress, Anda akan melihat banyak ikon dan opsi.
 
