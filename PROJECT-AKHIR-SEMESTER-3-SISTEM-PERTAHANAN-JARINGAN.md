@@ -43,7 +43,7 @@ sudo mkdir -p /srv/www
 sudo chown www-data: /srv/www
 curl https://wordpress.org/latest.tar.gz | sudo -u www-data tar zx -C /srv/www
 ````
-##Konfigurasi Apache untuk Wordpress
+## Konfigurasi Apache untuk Wordpress
 
 Untuk membuat situs Apache untuk WordPress. 
 
