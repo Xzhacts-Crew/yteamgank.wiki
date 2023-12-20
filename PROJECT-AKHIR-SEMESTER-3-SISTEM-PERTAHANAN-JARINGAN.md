@@ -283,6 +283,9 @@ Fitur "Under Attack Mode" bekerja dengan cara memeriksa setiap permintaan yang d
 
 Untuk meningkatkan keamanan aplikasi web mereka dan melindungi dari berbagai jenis serangan, termasuk serangan SQL injection, cross-site scripting (XSS), akses ke halam WP-login.php atau WP-admin dan sebagainya.
 
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/a6ecf6b4-d570-4292-9c1d-b50d09fe74ee)
+
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
 
 Web akan ter blocking jika di akses
