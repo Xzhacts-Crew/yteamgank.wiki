@@ -286,7 +286,7 @@ Untuk meningkatkan keamanan aplikasi web mereka dan melindungi dari berbagai jen
 ![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/a6ecf6b4-d570-4292-9c1d-b50d09fe74ee)
 
 
-![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/dde09935-59bc-4a16-8326-9c12ecb7f8f6)
 
 Web akan ter blocking jika di akses
 
