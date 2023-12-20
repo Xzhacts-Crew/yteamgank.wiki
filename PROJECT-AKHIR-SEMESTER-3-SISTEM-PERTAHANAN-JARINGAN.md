@@ -18,4 +18,8 @@
 ## Secure Apache dengan Let's Encrypt
 Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
 > sudo apt install certbot python3-certbot-apache
-
+sudo nano /etc/apache2/sites-available/your_domain.conf
+...
+ServerName your_domain
+ServerAlias www.your_domain
+...
