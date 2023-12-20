@@ -289,15 +289,22 @@ Untuk meningkatkan keamanan aplikasi web mereka dan melindungi dari berbagai jen
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/febd7bf1-fc5b-4bb8-83fe-3750a04d1231)
 
 Web akan ter blocking jika di akses
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/e77c32ec-b61f-4b7b-b4a8-aee2f3d6ee4e)
 
 
 ### Tampilan Web 
+
 Untuk tampilan home berisi berita - berita ter update
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/75fa1219-2fb2-49ce-bcda-6309a5c29d25)
+
 Untuk tampilan List Players berisi pemain - pemain yang ada di klub
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/42809307-750b-49a8-bab1-9e306245fd4c)
+
 Untuk tampilan fixture berisi match yang pernah atau akan ada
+
 ![image](https://github.com/nomercyplease/FINAL_PROJECT__WEB_SERVER_KULIAH/assets/145346772/70bccfb2-98e4-4be3-b56d-bfea0a36051c)
 
 
