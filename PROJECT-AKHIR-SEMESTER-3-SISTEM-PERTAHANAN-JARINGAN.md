@@ -131,6 +131,54 @@ Aktifkan MySQL dengan:
 sudo service mysql start
 ````
 
+Konfigurasikan Wordpress untuk terhubung ke Database
+
+Konfigurasi database salin contoh file konfigurasi ke wp-config.php:
+
+````
+sudo -u www-data cp /srv/www/wordpress/wp-config-sample.php /srv/www/wordpress/wp-config.php
+````
+
+Atur database di file konfigurasi(jangan ganti database_name_here atau username_here) pada perintah dibawah ini. Ganti (<your-password> dengan kata sandi database anda):
+
+````
+sudo -u www-data sed -i 's/database_name_here/wordpress/' /srv/www/wordpress/wp-config.php
+sudo -u www-data sed -i 's/username_here/wordpress/' /srv/www/wordpress/wp-config.php
+sudo -u www-data sed -i 's/password_here/<your-password>/' /srv/www/wordpress/wp-config.php
+````
+
+Terakhir di terminal, buka file konfigurasi di nano atau text editor lainnya:
+
+````
+sudo -u www-data nano /srv/www/wordpress/wp-config.php
+````
+
+Temukan berikut ini 
+
+````
+define( 'AUTH_KEY',         'put your unique phrase here' );
+define( 'SECURE_AUTH_KEY',  'put your unique phrase here' );
+define( 'LOGGED_IN_KEY',    'put your unique phrase here' );
+define( 'NONCE_KEY',        'put your unique phrase here' );
+define( 'AUTH_SALT',        'put your unique phrase here' );
+define( 'SECURE_AUTH_SALT', 'put your unique phrase here' );
+define( 'LOGGED_IN_SALT',   'put your unique phrase here' );
+define( 'NONCE_SALT',       'put your unique phrase here' );
+````
+Hapus baris tersebut (ctrl+k akan menghapus satu baris setiap kali anda menekan sesuai urutannya) 
+
+Kemudian simpan 
+
+Konfigurasi Wordpress
+
+Buka http://localhost/ di browser anda. Anda akan dimintai judul situs baru Anda, nama pengguna, kata sandi, dan alamat email. Perhatikan bahwa nama pengguna dan kata sandi yang Anda pilih di sini adalah untuk WordPress, dan tidak memberikan akses ke bagian lain mana pun dari server Anda - pilih nama pengguna dan kata sandi yang berbeda dengan kredensial MySQL (database) Anda, yang kami konfigurasikan untuk penggunaan WordPress, dan berbeda dengan kredensial Anda untuk masuk ke desktop atau shell komputer atau server Anda. Anda dapat memilih apakah Anda ingin situs Anda terindeks oleh mesin pencari.
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/745523a5-55ce-4606-a711-7851bc9feb78)
+
+Anda sekarang dapat masuk di bawah http://localhost/wp-login.php. Di Dashboard WordPress, Anda akan melihat banyak ikon dan opsi.
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/6af8f1a8-b7c0-4a2e-a03f-6f212011574a)
+
 ## Secure Apache dengan Let's Encrypt
 Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
 
