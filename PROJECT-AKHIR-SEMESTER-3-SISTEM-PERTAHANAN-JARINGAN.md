@@ -222,7 +222,7 @@ sudo dpkg -i cloudflared.deb &&
 sudo cloudflared service install eyJhIjoiZmU5YmZhODZhMGU0NjBlY2FmMmE2NmRkZTdkMzM5MTciLCJ0IjoiZWU4ZGRmODUtNDNhMC00Y2EyLThlYzAtZTc5MjVjMDE3MmY4IiwicyI6Ik1UZzRNMll6TURRdE5USXdaUzAwTlRkbUxUbGtPRGt0TmprMFpERTFNVE5sTmpJNCJ9
 ````
 ## Secure Apache dengan Let's Encrypt
-Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
+Kita menggunakan Certbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
 
 Step 1 Install Cerbot
 
