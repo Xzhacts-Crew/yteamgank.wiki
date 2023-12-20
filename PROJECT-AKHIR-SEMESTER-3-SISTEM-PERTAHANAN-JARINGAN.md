@@ -15,5 +15,7 @@
 * Penggunaan SSL Certificate pada layanan HTTP/Apache2 untuk mengamankan setiap halaman web. 
 * Penggunaan Domain pada layanan web untuk memastikan bahwa tidak ada dua situs web yang memiliki alamat domain yang sama.
 * Melakukukan pengecekan saat mengakses web
-##
+## Secure Apache dengan Let's Encrypt
+Kita menggunakan Cerbot untuk mengotomatisasi pemasangan, pembaruan, dan manajemen sertifikat SSL/TLS dari Let's Encrypt.
+> sudo apt install certbot python3-certbot-apache
 
