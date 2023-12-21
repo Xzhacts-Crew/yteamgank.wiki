@@ -337,7 +337,7 @@ Monitoring penggunaan CPU, Memori, dan dll untuk penggunaan mirip dengan Task Ma
 
 Mengubah port default SSH (Secure Shell) dari 22 ke port lain adalah salah satu langkah umum yang diambil untuk meningkatkan keamanan server.
 
-Ubah yang ada di /etc/ssh/sshd_config, lalu ubah seperti dibawah sesuaikan port yang ingin anda gunakkan:
+Ubah yang ada di /etc/ssh/sshd_config, lalu ubah seperti dibawah sesuaikan port yang ingin anda gunakan:
 
 ````
 Port ( Ubah lah port yang tidak digunakan, bisa cek di link: https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers )
