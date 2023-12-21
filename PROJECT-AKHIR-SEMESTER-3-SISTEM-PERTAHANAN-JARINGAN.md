@@ -330,6 +330,17 @@ Step 3 Install Htop
 sudo apt install htop
 ````
 
+## Ubah SSH Port
+
+Mengubah port default SSH (Secure Shell) dari 22 ke port lain adalah salah satu langkah umum yang diambil untuk meningkatkan keamanan server.
+
+````
+Port ( Ubah lah port yang tidak digunakan, bisa cek di link: https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers )
+#AddressFamily any
+#ListenAddress 0.0.0.0
+#ListenAddress ::
+````
+
 ## Tampilan Web 
 
 Untuk tampilan home berisi berita - berita ter update
