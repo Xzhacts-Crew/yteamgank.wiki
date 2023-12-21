@@ -329,6 +329,9 @@ Step 3 Install Htop
 ````
 sudo apt install htop
 ````
+Monitoring penggunaan CPU, Memori, dan dll untuk penggunaan mirip dengan Task Manager
+
+![image](https://github.com/Xzhacts-Crew/yteamgank/assets/145346772/98909ab4-350b-4c3b-806a-6506aee182f7)
 
 ## Ubah SSH Port
 
