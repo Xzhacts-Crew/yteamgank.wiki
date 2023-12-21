@@ -350,6 +350,19 @@ Port ( Ubah lah port yang tidak digunakan, bisa cek di link: https://en.wikipedi
 #ListenAddress ::
 ````
 
+lalu restart sshd
+
+````
+systemctl restart sshd
+````
+
+untuk ssh anda perlu seperti dibawah ini:
+
+````
+ssh -p (port yang baru) root@ip
+
+````
+
 ## Tampilan Web 
 
 Untuk tampilan home berisi berita - berita ter update
