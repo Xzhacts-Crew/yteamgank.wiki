@@ -19,6 +19,7 @@
 * Menambah antisipasi serangan DDOS.
 * Menginstall Nmap untuk pemindaian perangkat, IP Address, dan Port.
 * Menginstall Htop untuk memantau sumber daya yang ada di sistem.
+* Tersedia Tunnel Cloudlflare
 
 ## Install PHP dan Apache
 
